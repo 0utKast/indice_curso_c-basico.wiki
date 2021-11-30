@@ -1,1 +1,1 @@
-[¿Qué ocurre cuando se inicializa una variable sin un  valor?](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
+[¿Qué ocurre cuando se define una variable sin asignarle un  valor?](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
