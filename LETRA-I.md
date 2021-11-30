@@ -1,5 +1,7 @@
 [Identificador](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=255)
 
+[Identificadores (reglas nombres)](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=121)
+
 [Identificadores especiales](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=49)
 
 [Inicialización de valor (llaves vacías)](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=452)
