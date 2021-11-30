@@ -1,5 +1,7 @@
 [C](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=23)
 
+[Carácter de nueva línea o salto de línea ('\n')](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=312)
+
 [Código Binario ](https://youtu.be/QudXjdcwwx4?t=74)
 
 
