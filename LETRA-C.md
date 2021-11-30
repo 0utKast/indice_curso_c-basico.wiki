@@ -14,6 +14,8 @@
 
 [Comandos](https://youtu.be/QudXjdcwwx4?t=143)
 
+[Comentar y descomentar automáticamente con Visual Studio](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=395)
+
 [Comentarios](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=133)
 
 [Commenting out code (desactivar código con comentarios)](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
