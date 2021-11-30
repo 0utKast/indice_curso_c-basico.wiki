@@ -2,7 +2,11 @@
 
 [Paréntesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
 
+[PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
+
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
+
+[Prioridad PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
 [Proceso de compilación ](https://youtu.be/QudXjdcwwx4?t=330)
 
