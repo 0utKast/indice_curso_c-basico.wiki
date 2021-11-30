@@ -23,6 +23,8 @@
 
 [Compilar ](https://youtu.be/QudXjdcwwx4?t=330)
 
+[Compilar y ejecutar código en Visual Studio](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=715)
+
 [CPP](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
 [CPP Moderno](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
