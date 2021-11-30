@@ -20,6 +20,8 @@
 
 [Commenting out code (desactivar código con comentarios)](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
 
+[¿Cómo trabaja un programa C++?](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
+
 
 [Compilación ](https://youtu.be/QudXjdcwwx4?t=330)
 
