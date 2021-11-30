@@ -1,5 +1,7 @@
 [Sintaxis](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=7)
 
+[Snippets](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=239)
+
 [Software ](https://youtu.be/QudXjdcwwx4?t=55)
 
 [std::cout](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=628)
