@@ -4,4 +4,6 @@
 
 [Error de Sintaxis en Visual Studio.](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=73)
 
+[Espacios en blanco](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=6)
+
 [Estados de las variables en C++](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
