@@ -13,5 +13,11 @@
 [Comandos](https://youtu.be/QudXjdcwwx4?t=143)
 
 
+[Compilación] https://youtu.be/QudXjdcwwx4?t=330
+
+
+[Compilar ](https://youtu.be/QudXjdcwwx4?t=330)
+
+
 [CPU ](https://youtu.be/QudXjdcwwx4?t=19)
 
