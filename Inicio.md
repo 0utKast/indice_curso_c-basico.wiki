@@ -2,7 +2,7 @@
 
 [A](https://github.com/0utKast/indice_curso_c-basico/wiki/LETRA-A)  
 
-B  
+[B](https://github.com/0utKast/indice_curso_c-basico/wiki/LETRA-B) 
 
 C
 
