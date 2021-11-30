@@ -1,1 +1,1 @@
-ÍNDICE PARA LA LETRA Q
+[¿Qué ocurre cuando se inicializa una variable sin un  valor?](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
