@@ -4,6 +4,8 @@
 
 [Software ](https://youtu.be/QudXjdcwwx4?t=55)
 
+[std::cin](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=393)
+
 [std::cout](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=628)
 
 [std::cout](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=72)
