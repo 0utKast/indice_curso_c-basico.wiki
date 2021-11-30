@@ -4,7 +4,7 @@
 
 [Inicialización de variable por copia ](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=224)
 
-[Inicialización de variable uniforme](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=239)
+[Inicialización de variable uniforme, o por lista](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=239)
 
 [Inicializador](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=123)
 
