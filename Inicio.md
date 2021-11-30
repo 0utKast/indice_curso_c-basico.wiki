@@ -1,4 +1,4 @@
-# # # # # Índice alfabético de temas del curso de YouTube de C++ Básico.
+Índice alfabético de temas del curso de YouTube de C++ Básico.
 
 A  
 
