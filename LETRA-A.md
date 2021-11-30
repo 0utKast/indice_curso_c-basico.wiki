@@ -6,5 +6,7 @@
 
 [Aplicaciones ](https://youtu.be/QudXjdcwwx4?t=19)
 
+[Asignar Valor a una variable](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=35)
+
 
 
