@@ -19,3 +19,5 @@
 [Instanciar Variables](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=339)
 
 [Intérprete ](https://youtu.be/QudXjdcwwx4?t=377)
+
+[<iostream>](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=5)
