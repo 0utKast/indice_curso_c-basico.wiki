@@ -1,1 +1,6 @@
-ÍNDICE PARA LA LETRA C
+[Código Binario ](https://youtu.be/QudXjdcwwx4?t=74)
+[Código fuente](https://youtu.be/QudXjdcwwx4?t=55)
+[Código Máquina](https://youtu.be/QudXjdcwwx4?t=19)
+[Código Máquina ](https://youtu.be/QudXjdcwwx4?t=74)
+[Comandos](https://youtu.be/QudXjdcwwx4?t=143)
+[CPU ](https://youtu.be/QudXjdcwwx4?t=19)
