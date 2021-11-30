@@ -5,3 +5,5 @@
 [Operador de igualdad](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=92)
 
 [Operador de Inserción](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=628)
+
+[Operador de inserción (Uso)](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=187)
