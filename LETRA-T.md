@@ -1,1 +1,1 @@
-ÍNDICE PARA LA LETRA T
+[Tiempo de Compilación](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=457)
