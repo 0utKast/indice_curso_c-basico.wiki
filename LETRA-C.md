@@ -16,6 +16,8 @@
 
 [Comentarios](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=133)
 
+[Commenting out code (desactivar código con comentarios)](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
+
 
 [Compilación ](https://youtu.be/QudXjdcwwx4?t=330)
 
