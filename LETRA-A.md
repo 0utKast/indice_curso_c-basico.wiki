@@ -6,6 +6,8 @@
 
 [Aplicaciones ](https://youtu.be/QudXjdcwwx4?t=19)
 
+[Aridad](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=152)
+
 [Asignación por copia](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=50)
 
 [Asignar Valor a una variable](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=35)
