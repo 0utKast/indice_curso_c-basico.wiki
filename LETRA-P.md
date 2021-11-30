@@ -1,3 +1,5 @@
+[Palabras clave](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=3)
+
 [Paréntesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
 
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
