@@ -1,1 +1,1 @@
-Welcome to the indice_curso_c-basico wiki!
+[Ir a página de inicio](https://github.com/0utKast/indice_curso_c-basico/wiki/Inicio)
