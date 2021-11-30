@@ -1,1 +1,1 @@
-ÍNDICE PARA LA LETRA N
+[Namespace std::](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=77)
