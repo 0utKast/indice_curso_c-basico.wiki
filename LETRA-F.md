@@ -22,6 +22,8 @@
 
 [Funciones (identificador)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
 
+[Funciones (incluir como argumento la llamada a otra función)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=367)
+
 [Función llamada puede ser a su vez función llamador](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=306)
 
 [Función llamador y función llamada](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=173)
