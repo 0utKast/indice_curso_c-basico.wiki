@@ -8,6 +8,8 @@
 
 [Paréntesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
 
+[Pasar por valor](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=295)
+
 [PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
