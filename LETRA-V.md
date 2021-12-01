@@ -1,3 +1,5 @@
+[Valores de retorno funciones (problemas)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=24)
+
 [Variables](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=255)
 
 [Variables (estados)](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
