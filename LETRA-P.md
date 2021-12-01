@@ -32,3 +32,5 @@
 
 [Programador ](https://youtu.be/QudXjdcwwx4?t=19)
 
+[Prototipo de definición anticipada de función](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=258)
+
