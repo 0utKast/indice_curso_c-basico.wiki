@@ -44,4 +44,6 @@
 
 [Funciones (prototipo básico)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=191)
 
+[Funciones (sintaxis de definiciones anticipadas)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=253)
+
 [Funciones (Valores de retorno. Ejemplo práctico)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
