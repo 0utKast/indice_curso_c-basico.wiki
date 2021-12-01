@@ -12,6 +12,8 @@
 
 [Variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Variables locales (ciclo de vida, con ejemplo código)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=132)
+
 [Variables locales (vida útil en tiempo de ejecución)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=91)
 
 [Variables no inicializadas (problemas)](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
