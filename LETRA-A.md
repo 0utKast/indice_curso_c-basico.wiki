@@ -1,5 +1,7 @@
 [Adquirir datos (modos)](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=65)
 
+[Alcance es una propiedad en tiempo de compilación](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=199)
+
 [Alcances variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
 
 [Alto nivel ](https://youtu.be/QudXjdcwwx4?t=263)
