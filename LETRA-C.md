@@ -36,6 +36,8 @@
 
 [Compilación ](https://youtu.be/QudXjdcwwx4?t=330)
 
+[Compilación secuencial](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
+
 
 [Compilador ](https://youtu.be/QudXjdcwwx4?t=330)
 
