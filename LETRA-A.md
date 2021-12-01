@@ -6,7 +6,7 @@
 
 [Alto nivel ](https://youtu.be/QudXjdcwwx4?t=263)
 
-[Analizar línea a línea programa "Hola Mundo"](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=532)
+[Analizar linea a linea programa "Hola Mundo"](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=532)
 
 [Aplicaciones ](https://youtu.be/QudXjdcwwx4?t=19)
 
