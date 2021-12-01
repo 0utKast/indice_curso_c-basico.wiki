@@ -6,6 +6,8 @@
 
 [Parámetros (cómo trabajan juntos parámetros y argumentos)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=264)
 
+[Parámetros (proceso de inicialización en tiempo de ejecución](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=56)
+
 [Parámetros y Argumentos](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=115)
 
 [Paréntesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
