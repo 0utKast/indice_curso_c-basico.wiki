@@ -4,6 +4,8 @@
 
 [Funciones](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Funciones (Como recuperar un valor desde una llamada)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=125)
+
 [Funciones (cuerpo)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=265)
 
 [Funciones definidas por el usuario](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=45)
