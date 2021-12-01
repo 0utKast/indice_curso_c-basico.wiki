@@ -1,5 +1,7 @@
 [Adquirir datos (modos)](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=65)
 
+[Alcances variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
+
 [Alto nivel ](https://youtu.be/QudXjdcwwx4?t=263)
 
 [Analizar línea a línea programa "Hola Mundo"](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=532)
