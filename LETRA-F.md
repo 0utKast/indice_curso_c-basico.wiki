@@ -6,4 +6,6 @@
 
 [Funciones definidas por el usuario](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=45)
 
+[Funciones (definir y llamar](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=55)
+
 [Función main( )](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=433) 
