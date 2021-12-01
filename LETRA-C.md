@@ -29,6 +29,8 @@
 
 [Commenting out code (desactivar código con comentarios)](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
 
+[¿Cómo añadir nuevos archivos a un proyecto C++ en Visual Studio?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
+
 [¿Cómo se estructura el código en C++?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=8)
 
 [¿Cómo trabaja un programa C++?](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
