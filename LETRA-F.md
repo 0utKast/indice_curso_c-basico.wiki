@@ -4,7 +4,7 @@
 
 [Funciones](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
-[Funciones (obtener valor desde una función no llamadora](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
+[Funciones (obtener valor desde una función no llamadora)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
 
 [Funciones (Como recuperar un valor desde una llamada)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=125)
 
