@@ -1,3 +1,5 @@
+[Ejecución secuencial del código (problemas)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
+
 [Ejecutar programa ](https://youtu.be/QudXjdcwwx4?t=74)
 
 [Encadenamiento de operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
