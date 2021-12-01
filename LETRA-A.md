@@ -8,6 +8,8 @@
 
 [Argumentos](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=230)
 
+[Argumentos (cómo trabajan juntos parámetros y argumentos)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=264)
+
 [Argumentos (y parámetros)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=115)
 
 [Aridad](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=152)
