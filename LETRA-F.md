@@ -34,6 +34,8 @@
 
 [Funciones nunca pueden ser anidadas](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=384)
 
+[Funciones (¿por qué son necesarias las funciones anticipadas?)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=122)
+
 [Funciones (problemas valores de retorno)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=24)
 
 [Funciones (Proceso de llamada a funciones)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=60) 
