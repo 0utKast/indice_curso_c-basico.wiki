@@ -12,6 +12,8 @@
 
 [Funciones (después del nombre siempre paréntesis)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=242)
 
+[Funciones (dividir código en varias funciones)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=24)
+
 [Funciones (identificador)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
 
 [Función llamada puede ser a su vez función llamador](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=306)
