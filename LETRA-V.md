@@ -12,9 +12,11 @@
 
 [Variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Variables locales (vida útil en tiempo de ejecución)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=91)
+
 [Variables no inicializadas (problemas)](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
-[Variables (vida útil en tiempo de ejecución)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=91)
+
 
 [Visual Studio](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=241)
 
