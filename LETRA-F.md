@@ -14,6 +14,8 @@
 
 [Funciones (identificador)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
 
+[Función llamada puede ser a su vez función llamador](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=306)
+
 [Función llamador y función llamada](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=173)
 
 [Función main( )](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=433)
