@@ -13,3 +13,5 @@
 [Función main( )](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=433)
 
 [Funciones (Proceso de llamada a funciones)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=60) 
+
+[Funciones (prototipo básico)](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=191)
