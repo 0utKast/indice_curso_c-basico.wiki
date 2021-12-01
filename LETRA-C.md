@@ -12,7 +12,7 @@
 [Codigo fuente](https://youtu.be/QudXjdcwwx4?t=55)
 
 
-[Codigo Maquina](https://youtu.be/QudXjdcwwx4?t=19)
+[Código Maquina](https://youtu.be/QudXjdcwwx4?t=19)
 
 
 [Codigo Maquina ](https://youtu.be/QudXjdcwwx4?t=74)
