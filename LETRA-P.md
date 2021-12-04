@@ -18,6 +18,8 @@
 
 [¿Por que son necesarias las funciones anticipadas?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=122)
 
+[¿Por qué son obligatorias las definiciones anticipadas en los programas multi-archivos?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=256)
+
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
 
 [Prioridad PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
