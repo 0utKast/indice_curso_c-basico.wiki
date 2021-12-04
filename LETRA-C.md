@@ -17,6 +17,8 @@
 
 [Codigo Maquina ](https://youtu.be/QudXjdcwwx4?t=74)
 
+[Colisisión de nombres (ejemplo de código) ](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=69)
+
 [Colisión de nombres (o conflicto de nombres)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=42)
 
 
