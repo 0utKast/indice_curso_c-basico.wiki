@@ -2,6 +2,8 @@
 
 [Ejecutar programa ](https://youtu.be/QudXjdcwwx4?t=74)
 
+[Eliminar archivos de un proyecto con Visual Studio](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
+
 [Encadenamiento de operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
 [Ensamblador ](https://youtu.be/QudXjdcwwx4?t=188)
