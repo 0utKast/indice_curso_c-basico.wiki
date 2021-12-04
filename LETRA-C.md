@@ -21,6 +21,8 @@
 
 [Colisión de nombres (o conflicto de nombres)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=42)
 
+[Colisión de nombres (supuestos en los que se producen)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=135)
+
 
 [Columna guia en Visual Studio](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=353)
 
