@@ -8,6 +8,8 @@
 
 [Analizar linea a linea programa "Hola Mundo"](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=532)
 
+[Añadir nuevos archivos a proyecto en Visual Studio](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=48)
+
 [Aplicaciones ](https://youtu.be/QudXjdcwwx4?t=19)
 
 [Argumentos](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=230)
