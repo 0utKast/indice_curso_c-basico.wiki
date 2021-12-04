@@ -31,6 +31,8 @@
 
 [¿Como añadir nuevos archivos a un proyecto C++ en Visual Studio?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
 
+[¿Cómo se compilan programas de varios archivos?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
+
 [¿Como se estructura el codigo en C++?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=8)
 
 [¿Como trabaja un programa C++?](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
@@ -42,6 +44,8 @@
 
 
 [Compilador ](https://youtu.be/QudXjdcwwx4?t=330)
+
+[Compilador (Cómo compila programas multi-archivos)](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
 
 
 [Compilar ](https://youtu.be/QudXjdcwwx4?t=330)
