@@ -59,5 +59,7 @@
 
 [Crear proyecto CPP en VS](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=276)
 
+[Crear un programa multi-archivo](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=191)
+
 [Cuerpo de una función](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=589)
 
