@@ -30,4 +30,6 @@
 
 [Visual Studio (Añadir nuevos archivos a un proyecto)](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=48)
 
+[Visual Studio (Eliminar archivos de un proyecto)](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
+
 [void](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=200)
