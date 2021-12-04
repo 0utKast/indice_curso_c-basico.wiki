@@ -2,4 +2,6 @@
 
 [Namespaces (Por qué son necesarios?)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=3)
 
+[Namespaces (¿Para qué sirven?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=233)
+
 [Nombres identificadores (reglas)](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=121)
