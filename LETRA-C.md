@@ -17,6 +17,8 @@
 
 [Codigo Maquina ](https://youtu.be/QudXjdcwwx4?t=74)
 
+[Colisión de nombres (o conflicto de nombres)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=42)
+
 
 [Columna guia en Visual Studio](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=353)
 
