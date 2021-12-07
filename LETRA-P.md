@@ -18,11 +18,13 @@
 
 [PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
-[¿Por que no debemos usar nunca la directiva using namespace?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=616)
+[¿Por qué las macros como constantes se desaconsejan en C++ Moderno?](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=184)
 
-[¿Por que se movió toda la librería estándar al namespace std::?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=479)
+[¿Por qué no debemos usar nunca la directiva using namespace?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=616)
 
-[¿Por que son necesarias las funciones anticipadas?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=122)
+[¿Por qué se movió toda la librería estándar al namespace std::?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=479)
+
+[¿Por qué son necesarias las funciones anticipadas?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=122)
 
 [¿Por qué son obligatorias las definiciones anticipadas en los programas multi-archivos?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=256)
 
