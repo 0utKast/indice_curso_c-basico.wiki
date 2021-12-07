@@ -1,10 +1,12 @@
-[Ejecucion secuencial del codigo (problemas)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
+[Ejecución secuencial del código (problemas)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
 
 [Ejecutar programa ](https://youtu.be/QudXjdcwwx4?t=74)
 
 [Eliminar archivos de un proyecto con Visual Studio](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
 
 [Encadenamiento de operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
+
+[endif (directiva #endif, compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
 [Ensamblador ](https://youtu.be/QudXjdcwwx4?t=188)
 
@@ -16,7 +18,7 @@
 
 [Estados de las variables en C++](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
 
-[Evaluacion de expresiones (proceso)](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=396)
+[Evaluación de expresiones (proceso)](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=396)
 
 [Evaluar expresiones](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=348)
 
