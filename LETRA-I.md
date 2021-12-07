@@ -6,6 +6,8 @@
 
 [Identificadores especiales](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=49)
 
+[if 0 (directiva #if 0. Alternativa a comentarios)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=336)
+
 [ifdef (directiva #ifdef, compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
 [ifndef (directiva #ifndef, compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
