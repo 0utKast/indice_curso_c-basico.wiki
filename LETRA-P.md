@@ -28,6 +28,8 @@
 
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
 
+[Preprocesamiento](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Prioridad PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
 [Proceso de compilacion ](https://youtu.be/QudXjdcwwx4?t=330)
