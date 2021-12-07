@@ -2,17 +2,17 @@
 
 [Parametros](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
 
-[Parametros (añadir parametro a una funcion. Ejemplo práctico)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=317)
+[Parámetros (añadir parámetro a una función. Ejemplo práctico)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=317)
 
-[Parametros (cómo trabajan juntos parámetros y argumentos)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=264)
+[Parámetros (cómo trabajan juntos parámetros y argumentos)](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=264)
 
-[Parametros (proceso de inicialización en tiempo de ejecución](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=56)
+[Parámetros (proceso de inicialización en tiempo de ejecución](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=56)
 
-[Parametros y Argumentos](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=115)
+[Parámetros y Argumentos](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=115)
 
 [¿Para qué sirven los namespaces?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=233)
 
-[Parentesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
+[Paréntesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
 
 [Pasar por valor](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=295)
 
@@ -20,7 +20,7 @@
 
 [¿Por que no debemos usar nunca la directiva using namespace?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=616)
 
-[¿Por que se movio toda la libreria estandar al namespace std::?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=479)
+[¿Por que se movió toda la librería estándar al namespace std::?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=479)
 
 [¿Por que son necesarias las funciones anticipadas?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=122)
 
@@ -28,19 +28,21 @@
 
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
 
+[Preprocesador](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=16)
+
 [Preprocesamiento](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Prioridad PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
-[Proceso de compilacion ](https://youtu.be/QudXjdcwwx4?t=330)
+[Proceso de compilación ](https://youtu.be/QudXjdcwwx4?t=330)
 
-[Proceso de interpretacion ](https://youtu.be/QudXjdcwwx4?t=377)
+[Proceso de interpretación ](https://youtu.be/QudXjdcwwx4?t=377)
 
 [Programa ](https://youtu.be/QudXjdcwwx4?t=19)
 
-[Programacion ](https://youtu.be/QudXjdcwwx4?t=19)
+[Programación ](https://youtu.be/QudXjdcwwx4?t=19)
 
 [Programador ](https://youtu.be/QudXjdcwwx4?t=19)
 
-[Prototipo de definicion anticipada de funcion](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=258)
+[Prototipo de definición anticipada de funcion](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=258)
 
