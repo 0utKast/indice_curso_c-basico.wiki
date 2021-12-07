@@ -12,6 +12,8 @@
 
 [Definir variables](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=297)
 
+[Directiva #include](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
+
 [Directivas del Preprocesador](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=30)
 
 [Dividir programas C++ en múltiples archivos](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
