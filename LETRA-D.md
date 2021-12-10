@@ -23,3 +23,5 @@
 [Directivas del Preprocesador](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=30)
 
 [Dividir programas C++ en múltiples archivos](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
+[¿Dónde se encuentra el archivo <iostream> en proyecto VS?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=69)
