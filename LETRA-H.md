@@ -3,6 +3,8 @@
 
 [Header (crear nuestros propios archivos header)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=171)
 
+[Header (mejores prácticas archivos header)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=684)
+
 [Header (partes de un archivo header)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=256)
 
 [Header (¿Qué se incluye en los archivos header o .h?)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=112)
