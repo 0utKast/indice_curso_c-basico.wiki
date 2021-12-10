@@ -1,6 +1,8 @@
 [.h (¿Qué son los archivos .h?)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 [Hardware ](https://youtu.be/QudXjdcwwx4?t=68)
 
+[Header (crear nuestros propios archivos header)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=171)
+
 [Header (¿Qué se incluye en los archivos header o .h?)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=112)
 
 [Header  (¿Qué son los archivos header?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
