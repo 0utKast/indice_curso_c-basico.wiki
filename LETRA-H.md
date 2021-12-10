@@ -1,4 +1,7 @@
+[.h (¿Qué son los archivos .h?)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 [Hardware ](https://youtu.be/QudXjdcwwx4?t=68)
+
+[Header  (¿Qué son los archivos header?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Header iostream](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=5)
 
