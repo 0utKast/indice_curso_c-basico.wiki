@@ -71,6 +71,8 @@
 
 [CPU ](https://youtu.be/QudXjdcwwx4?t=19)
 
+[Crear nuestros propios archivos header](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=171)
+
 [Crear proyecto CPP en VS](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=276)
 
 [Crear un programa multi-archivo](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=191)
