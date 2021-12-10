@@ -8,4 +8,6 @@
 
 [Lenguaje interpretado ](https://youtu.be/QudXjdcwwx4?t=377)
 
+[Librerías heredadas de C (¿Cuál es su sintaxis en C++ moderno?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=654)
+
 [Literales](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=19)
