@@ -37,6 +37,8 @@
 
 [¿Cómo añadir nuevos archivos a un proyecto C++ en Visual Studio?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
 
+[¿Cómo accede el compilador a los namespaces?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [¿Cómo se compilan programas de varios archivos?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
 
 [¿Cómo se estructura el código en C++?](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=8)
