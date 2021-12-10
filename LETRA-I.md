@@ -12,7 +12,7 @@
 
 [ifndef (directiva #ifndef, compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
-[Include (diferencia sintaxis #includes preconstruidos y de elaboración propia.] https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=468
+[Include (diferencia sintaxis #includes preconstruidos y de elaboración propia.] (https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=468)
 
 [Include (directiva #include)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
 
