@@ -44,4 +44,6 @@
 
 [iostream](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=5)
 
-[iostream(ver archivo <iostream> dentro de proyecto Visual Studio](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=85)
+[¿Por qué <iostream> y otros librerías estándar no tienen extensión .h?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=510)
+
+[iostream(ver archivo <iostream> dentro de proyecto Visual Studio)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=85)
