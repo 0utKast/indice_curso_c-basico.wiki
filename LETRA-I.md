@@ -12,6 +12,8 @@
 
 [ifndef (directiva #ifndef, compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
+[in, integer e integral: sus significados](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=342)
+
 [Include(¿cómo busca el compilador los archivos include en VS?)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=510)
 
 [Include (diferencia sintaxis #includes preconstruidos y de elaboración propia.)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=468)
