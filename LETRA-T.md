@@ -12,4 +12,6 @@
 
 [Tipo de un Objeto](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=389)
 
+[Tipos de datos fundamentales](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=305)
+
 [Tipos definidos por el usuario](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=449)
