@@ -24,6 +24,8 @@
 
 [Variables no inicializadas (problemas)](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
+[Variables y memoria RAM](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Visual Studio](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=241)
 
 [Visual Studio (Añadir archivos ya existentes dentro de un proyecto)](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
