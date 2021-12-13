@@ -32,6 +32,8 @@
 
 [Portabilidad(problemas) ](https://youtu.be/QudXjdcwwx4?t=158)
 
+[Pragma once como header guard](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=443)
+
 [Preprocesador](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=16)
 
 [Preprocesador (directivas del)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=30)
