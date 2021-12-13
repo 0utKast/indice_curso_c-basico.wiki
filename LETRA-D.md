@@ -18,6 +18,8 @@
 
 [Digito Binario (bit)](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=36)
 
+[Direcciones de memoria](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=91)
+
 [Directiva #include](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
 
 [Directiva #define](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
