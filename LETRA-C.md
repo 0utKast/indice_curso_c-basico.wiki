@@ -1,5 +1,7 @@
 [C](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=23)
 
+[Cálculo de valores posibles de un objeto con 2^n](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=235)
+
 [Camel Case](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=352)
 
 [Carácter de nueva línea o salto de línea ('\n')](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=312)
