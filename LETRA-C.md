@@ -48,7 +48,7 @@
 [¿Cómo trabaja un programa C++?](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
 
 
-[Compilación ](https://youtu.be/QudXjdcwwx4?t=330)
+[Compilación proceso de ](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=2)
 
 [Compilación condicional](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
