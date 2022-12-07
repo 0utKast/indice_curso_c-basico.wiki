@@ -4,6 +4,8 @@
 
 [Tamaños de los tipos de datos fundamentales. Tabla](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=324)
 
+[Tamaño de los tipos de datos. Calcular con sizeof(tipo)](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=354)
+
 [Ternario](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=152)
 
 [Tiempo de Compilacion](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=457)
