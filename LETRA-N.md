@@ -4,6 +4,8 @@
 
 [Namespace std::](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=77)
 
+[Namespace std:: origen y causas](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=478)
+
 [Namespaces (Por qué son necesarios?)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=3)
 
 [Namespaces (¿Para qué sirven?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=233)
