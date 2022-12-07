@@ -44,6 +44,8 @@
 
 [Proceso de compilación ](https://youtu.be/QudXjdcwwx4?t=330)
 
+[Proceso de compilación: partes ](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=2)
+
 [Proceso de interpretación ](https://youtu.be/QudXjdcwwx4?t=377)
 
 [Programa ](https://youtu.be/QudXjdcwwx4?t=19)
