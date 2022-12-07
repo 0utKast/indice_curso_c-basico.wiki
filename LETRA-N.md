@@ -6,7 +6,7 @@
 
 [Namespace std:: origen y causas](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=478)
 
-[Namespace std:: ¿Porque no usarlo con using?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=615)
+[Namespace std:: ¿Por qué no usarlo con using?](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=615)
 
 [Namespaces (Por qué son necesarios?)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=3)
 
