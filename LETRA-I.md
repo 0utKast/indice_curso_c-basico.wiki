@@ -46,6 +46,8 @@
 
 [Integer (Los cuatro subtipos](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=26)
 
+[Integer (División en signed y unsigned](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=51)
+
 [Interprete ](https://youtu.be/QudXjdcwwx4?t=377)
 
 [iostream](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=5)
