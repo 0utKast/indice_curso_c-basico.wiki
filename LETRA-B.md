@@ -6,6 +6,8 @@
 
 [Bits ](https://youtu.be/QudXjdcwwx4?t=115)
 
+[Bit signed o bit del signo ](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=101)
+
 [Bjarne Stroustrup](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
 [Bytes ](https://youtu.be/QudXjdcwwx4?t=115)
