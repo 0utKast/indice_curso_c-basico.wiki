@@ -48,6 +48,8 @@
 
 [Integer (División en signed y unsigned](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=51)
 
+[Integer (Problemas división integers](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=325)
+
 [Integer (Rango de valores)](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=145)
 
 [Integer (Tabla rango integers signed)](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=184)
