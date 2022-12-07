@@ -83,5 +83,7 @@
 
 [cstdlib (¿Por qué esta librería no lleva una extensión .h?)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=654)
 
+[¿Cuál es el tamaño de un objeto?](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=113)
+
 [Cuerpo de una función](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=589)
 
