@@ -60,7 +60,7 @@
 
 [Integers unsigned (envolvimiento)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234)
 
-[Integers unsigned (Overflow o desbordamiento)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=225)
+[Integers unsigned (No Overflow, sí envolvimiento)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=225)
 
 [Integers unsigned (Tabla rangos intergers unsigned)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=195)
 
