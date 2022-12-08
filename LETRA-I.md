@@ -56,6 +56,8 @@
 
 [Integers unsigned](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Integers unsigned (comportamiento envolvente)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=18)
+
 [Interprete ](https://youtu.be/QudXjdcwwx4?t=377)
 
 [iostream](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=5)
