@@ -58,6 +58,8 @@
 
 [Integers unsigned (comportamiento envolvente)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=18)
 
+[Integers unsigned (Ejemplos de funcionamiento errático)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=422)
+
 [Integers unsigned (Ejemplo de envolvimiento)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234)
 
 [Integers unsigned (No Overflow, sí envolvimiento)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=225)
