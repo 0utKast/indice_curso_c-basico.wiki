@@ -66,7 +66,7 @@
 
 [Integers unsigned (¿Qué ocurre si le pasamos un número negativo?)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=344)
 
-[Integers unsigned (Tabla rangos intergers unsigned)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=195)
+[Integers unsigned (Tabla rangos integers unsigned)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=195)
 
 [Interprete ](https://youtu.be/QudXjdcwwx4?t=377)
 
