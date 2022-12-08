@@ -52,11 +52,13 @@
 
 [Integer (Rango de valores)](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=145)
 
-[Integer (Tabla rango integers signed)](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=184)
+[Integer signed (Tabla rango integers signed)](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=184)
 
 [Integers unsigned](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Integers unsigned (comportamiento envolvente)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=18)
+
+[Integers unsigned (Tabla rangos intergers unsigned)](https://youtu.be/zGpEF49z_Ow?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=195)
 
 [Interprete ](https://youtu.be/QudXjdcwwx4?t=377)
 
