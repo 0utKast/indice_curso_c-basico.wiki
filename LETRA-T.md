@@ -14,6 +14,8 @@
 
 [Tipo de datos (¿Para qué los necesitamos?)](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=195)
 
+[Tipo fundamental char](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Tipo de Retorno](https://youtu.be/oe9ybyj5OyM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=199)
 
 [Tipo de un Objeto](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=389)
@@ -23,3 +25,4 @@
 [Tipos de datos fundamentales. Tabla de tamaños](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=324)
 
 [Tipos definidos por el usuario](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=449)
+
