@@ -10,6 +10,8 @@
 
 [Carácter de nueva línea o salto de línea ('\n')](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=312)
 
+[Char (tipo fundamental)](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Clasificación Operadores C++](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=110)
 
 [Código Binario ](https://youtu.be/QudXjdcwwx4?t=74)
