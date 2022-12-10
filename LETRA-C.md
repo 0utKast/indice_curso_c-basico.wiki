@@ -16,6 +16,8 @@
 
 [Clasificación Operadores C++](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=110)
 
+[Código ASCII ](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=44)
+
 [Código Binario ](https://youtu.be/QudXjdcwwx4?t=74)
 
 [Código fuente](https://youtu.be/QudXjdcwwx4?t=55)
