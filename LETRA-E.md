@@ -4,6 +4,8 @@
 
 [Eliminar archivos de un proyecto con Visual Studio](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
 
+[else if(declaración condicional)](https://youtu.be/L5QoM9WGQCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=322)
+
 [Encadenamiento de operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
 [endif (directiva #endif, compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
