@@ -26,6 +26,8 @@
 
 [Aridad](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=152)
 
+[ASCII (Código)](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=44)
+
 [Asignacion por copia](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=50)
 
 [Asignar Valor a una variable](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=35)
