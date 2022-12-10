@@ -12,6 +12,8 @@
 
 [Boole George](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
 
+[Boolalpha](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234))
+
 [Boolean o Booleanos (valores)](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ
