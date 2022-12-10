@@ -1,5 +1,7 @@
 [C](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=23)
 
+[Cadena Condicional](https://youtu.be/L5QoM9WGQCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=332)
+
 [Calcular el tamaño de los tipos de datos con sizeof(tipo)](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=354)
 
 [Cálculo de valores posibles de un objeto con 2^n](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=235)
@@ -12,12 +14,9 @@
 
 [Código Binario ](https://youtu.be/QudXjdcwwx4?t=74)
 
-
 [Código fuente](https://youtu.be/QudXjdcwwx4?t=55)
 
-
 [Código Máquina](https://youtu.be/QudXjdcwwx4?t=19)
-
 
 [Código Maquina ](https://youtu.be/QudXjdcwwx4?t=74)
 
@@ -27,9 +26,7 @@
 
 [Colisión de nombres (supuestos en los que se producen)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=135)
 
-
 [Columna guía en Visual Studio](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=353)
-
 
 [Comandos](https://youtu.be/QudXjdcwwx4?t=143)
 
@@ -51,18 +48,15 @@
 
 [¿Cómo trabaja un programa C++?](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
 
-
 [Compilación proceso de ](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=2)
 
 [Compilación condicional](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
 [Compilación secuencial](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
 
-
 [Compilador ](https://youtu.be/QudXjdcwwx4?t=330)
 
 [Compilador (Cómo compila programas multi-archivos)](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=216)
-
 
 [Compilar ](https://youtu.be/QudXjdcwwx4?t=330)
 
@@ -81,7 +75,6 @@
 [CPP](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
 [CPP Moderno](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
-
 
 [CPU ](https://youtu.be/QudXjdcwwx4?t=19)
 
