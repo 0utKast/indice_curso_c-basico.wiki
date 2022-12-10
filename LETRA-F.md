@@ -1,5 +1,7 @@
 [Float Point](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Float Point (Error de redondeo)](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=382)
+
 [Float Point (Tabla de tipos de datos)](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=61)
 
 [Float Point (Notación científica)](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=193)
