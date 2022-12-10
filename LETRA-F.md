@@ -2,6 +2,8 @@
 
 [Float Point (Tabla de tipos de datos)](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=61)
 
+[Float Point (Notación científica)](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=193)
+
 [Formateado del Codigo](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=167)
 
 [Formato binario](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=112)[Funciones](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=378)
