@@ -14,5 +14,7 @@
 
 [Nombres identificadores (reglas)](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=121)
 
+[Nan e Inf](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=568)
+
 [Notación científica](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=193)
 
