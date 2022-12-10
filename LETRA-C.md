@@ -42,6 +42,8 @@
 
 [Commenting out code (desactivar código con comentarios)](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
 
+[Comillas simples y comillas dobles (diferencias)](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=427)
+
 [¿Cómo añadir nuevos archivos a un proyecto C++ en Visual Studio?](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
 
 [¿Cómo accede el compilador a los namespaces?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
