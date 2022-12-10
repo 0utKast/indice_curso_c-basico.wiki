@@ -10,6 +10,8 @@
 
 [Ensamblador ](https://youtu.be/QudXjdcwwx4?t=188)
 
+[Error de redondeo con Float Points)](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=382)
+
 [Error de Sintaxis en Visual Studio.](https://youtu.be/_dAANSRWnbo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=73)
 
 [Espacios en blanco](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=6)
