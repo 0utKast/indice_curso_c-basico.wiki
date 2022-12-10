@@ -1,1 +1,1 @@
-ÍNDICE PARA LA LETRA G
+[George Boole](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
