@@ -10,6 +10,8 @@
 
 [Bjarne Stroustrup](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
+[Boole George](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
+
 [Boolean o Booleanos (valores)](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ
