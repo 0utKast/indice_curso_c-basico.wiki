@@ -34,6 +34,8 @@
 
 [Pragma once como header guard](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=443)
 
+[Precisión con Float Points](https://youtu.be/ka_JRo0fBGM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=250)
+
 [Preprocesador](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=16)
 
 [Preprocesador (directivas del)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=30)
