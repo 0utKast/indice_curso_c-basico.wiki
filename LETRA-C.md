@@ -70,6 +70,8 @@
 
 [Comportamientos indefinidos](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=420)
 
+[Condicional if](https://youtu.be/L5QoM9WGQCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=72)
+
 [Convención de nombres para los Header Guards](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=228)
 
 [CPP](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
