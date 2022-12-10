@@ -8,6 +8,8 @@
 
 [Camel Case](https://youtu.be/SOMshEqJNvI?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=352)
 
+[Carácter (¿Qué es?](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=13)
+
 [Carácter de nueva línea o salto de línea ('\n')](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=312)
 
 [Char (tipo fundamental)](https://youtu.be/PxDsB9_c0Co?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
