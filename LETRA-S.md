@@ -38,6 +38,8 @@
 
 [std::string con std::cin](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=165)
 
+[std::string (tamaño)](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=508)
+
 [std::ws](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=290)
 
 
