@@ -26,3 +26,7 @@
 
 [Tipos definidos por el usuario](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=449)
 
+[Tipos parametrizables](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=310)
+
+
+
