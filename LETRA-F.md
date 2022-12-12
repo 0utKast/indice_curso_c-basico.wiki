@@ -59,3 +59,8 @@
 [Funciones (sintaxis de definiciones anticipadas)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=253)
 
 [Funciones (Valores de retorno. Ejemplo practico)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
+
+[Funciones manipulador](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=299)
+
+
+
