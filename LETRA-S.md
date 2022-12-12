@@ -31,3 +31,6 @@
 [std::cout](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=72)
 
 [std::endl](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=237)
+
+[std::string](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=42)
+
