@@ -34,7 +34,7 @@
 
 [Inicialización de variable uniforme, o de lista, la mas aconsejable](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=239)
 
-[Inicialización entre llaves univorme o de lista, para evitar pérdidas de información](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=176)
+[Inicialización entre llaves uniforme o de lista, para evitar pérdidas de información](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=176)
 
 [Inicializador](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=123)
 
