@@ -84,6 +84,8 @@
 
 [Conversión de tipos implícita](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
 
+[Conversión de tipos explícita con static_cast](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=242)
+
 [Conversión de tipos explícita](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=98)
 
 [Conversión de tipos con truncamiento (pérdida de datos)](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=138)
