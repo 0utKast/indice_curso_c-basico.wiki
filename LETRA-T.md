@@ -2,6 +2,8 @@
 
 [Tamaño de un objeto ¿Cuál es?](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=113)
 
+[Tamaño de un std::string](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=508)
+
 [Tamaños de los tipos de datos fundamentales. Tabla](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=324)
 
 [Tamaño de los tipos de datos. Calcular con sizeof(tipo)](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=354)
