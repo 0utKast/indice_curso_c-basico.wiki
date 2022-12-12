@@ -80,6 +80,8 @@
 
 [Convención de nombres para los Header Guards](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=228)
 
+[Conversión de tipos](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=26)
+
 [CPP](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
 [CPP Moderno](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
