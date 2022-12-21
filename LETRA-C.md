@@ -78,6 +78,8 @@
 
 [Condicional if else](https://youtu.be/L5QoM9WGQCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
 
+[Constantes](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Convención de nombres para los Header Guards](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=228)
 
 [Conversión de tipos](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=26)
