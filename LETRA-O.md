@@ -20,6 +20,8 @@
 
 [Operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=62)
 
+[Operadores(Asociatividad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=150)
+
 [Operadores(Niveles de Prioridad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=104)
 
 [Operadores(prioridad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
