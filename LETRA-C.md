@@ -90,6 +90,8 @@
 
 [Constantes en tiempo de ejecución](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=181)
 
+[Constantes simbólicas](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=415)
+
 [Convención de nombres para los Header Guards](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=228)
 
 [Conversión de tipos](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=26)
