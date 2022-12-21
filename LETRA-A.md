@@ -32,6 +32,8 @@
 
 [Asignar Valor a una variable](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=35)
 
+[Asociatividad de Operadores](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=150)
+
 [Autoformateo de Codigo en Visual Studio](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=405)
 
 
