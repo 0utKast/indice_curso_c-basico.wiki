@@ -8,6 +8,8 @@
 
 [Memoria RAM](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=142)
 
+[Modificar Prioridad de los Operadores con el uso de Paréntesis)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=340)
+
 [Modo debug y modo release en Visual Studio](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
 [Modo recursivo](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=96)
