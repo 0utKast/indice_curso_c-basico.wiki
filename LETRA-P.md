@@ -42,6 +42,8 @@
 
 [Preprocesamiento](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Prioridad de los Operadores](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
+
 [Prioridad PEMDAS](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=251)
 
 [Proceso de compilación ](https://youtu.be/QudXjdcwwx4?t=330)
