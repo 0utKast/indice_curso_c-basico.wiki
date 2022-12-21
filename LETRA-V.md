@@ -14,6 +14,8 @@
 
 [Variables Constantes](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Variables Constantes(inicialización)](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
+
 [Variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables locales (alcances)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
