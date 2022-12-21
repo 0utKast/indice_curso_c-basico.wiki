@@ -22,6 +22,8 @@
 
 [Operadores(Asociatividad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=150)
 
+[Operadores(Modificar prioridad con uso de Paréntesis)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=340)
+
 [Operadores(Niveles de Prioridad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=104)
 
 [Operadores(prioridad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
