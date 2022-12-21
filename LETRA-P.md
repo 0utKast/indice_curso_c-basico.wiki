@@ -14,6 +14,8 @@
 
 [Paréntesis (en funciones)](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=490)
 
+[Paréntesis(Uso para modificar la Prioridad de los Operadores)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=340)
+
 [Partes de un archivo header (.h)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=256)
 
 [Pasar por valor](https://youtu.be/A0h2EV3u84o?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=295)
