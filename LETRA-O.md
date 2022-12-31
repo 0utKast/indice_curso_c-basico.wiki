@@ -30,6 +30,10 @@
 
 [Operadores Aritméticos](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Operadores Unarios](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=15)
+
+
+
 [Overflow o desbordamiento rango de datos](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=200)
 
 
