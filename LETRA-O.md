@@ -28,6 +28,8 @@
 
 [Operadores(prioridad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
 
+[Operadores Aritméticos](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Overflow o desbordamiento rango de datos](https://youtu.be/wt1P7x1nlGQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=200)
 
 
