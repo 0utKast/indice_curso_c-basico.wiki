@@ -22,6 +22,8 @@
 
 [static_cast. Conversión de tipos explícita](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=242)
 
+[static_cast. Conversión Operandos de división](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=190)
+
 [std::boolalpha](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234)
 
 [std::cin](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=393)
