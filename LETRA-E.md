@@ -1,4 +1,4 @@
-[Efectos secundarios de funciones o expreesiones](https://youtu.be/KHX3WTaIERw?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=289)
+[Efectos secundarios de funciones o expresiones](https://youtu.be/KHX3WTaIERw?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=289)
 
 [Ejecución secuencial del código (problemas)](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=40)
 
