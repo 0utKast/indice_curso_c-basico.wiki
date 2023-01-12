@@ -12,6 +12,8 @@
 
 [Bloques](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Bloques(anidamiento)](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=66)
+
 [Boole George](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
 
 [boolalpha](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234)
