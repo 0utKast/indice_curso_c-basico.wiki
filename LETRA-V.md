@@ -12,7 +12,9 @@
 
 [Variables (estados)](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
 
-[Variables Constantes](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+[Variables Constantes(inicialización)](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
+
+[Variables (Ocultación o sombreado de) Constantes](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables Constantes(inicialización)](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
 
