@@ -20,6 +20,8 @@
 
 [Software ](https://youtu.be/QudXjdcwwx4?t=55)
 
+[Sombreado, ocultación de Variables](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [static_cast. Conversión de tipos explícita](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=242)
 
 [static_cast. Conversión Operandos de división](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=190)
