@@ -22,6 +22,8 @@
 
 [Operador de resolución de alcance](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=557)
 
+[Operador de resolución de alcance](https://youtu.be/42TxCtBjWz8?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=330)
+
 [Operador Exponente (std::pow)](https://youtu.be/XsyFIzvldsw?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=176)
 
 [Operador Modulus](https://youtu.be/XsyFIzvldsw?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=17)
