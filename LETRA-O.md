@@ -26,6 +26,8 @@
 
 [Operador Not](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=105)
 
+[Operador Not(problemas con su alta prioridad)](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=169)
+
 [Operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=62)
 
 [Operadores(Asociatividad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=150)
