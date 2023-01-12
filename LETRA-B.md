@@ -10,6 +10,8 @@
 
 [Bjarne Stroustrup](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
+[Bloques](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Boole George](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
 
 [boolalpha](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234)
