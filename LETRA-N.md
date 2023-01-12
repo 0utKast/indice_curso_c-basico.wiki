@@ -4,6 +4,8 @@
 
 [Namespace global](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=377)
 
+[namespace (palabra clave)](https://youtu.be/42TxCtBjWz8?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=138)
+
 [Namespace std::](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=77)
 
 [Namespace std:: origen y causas](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=478)
