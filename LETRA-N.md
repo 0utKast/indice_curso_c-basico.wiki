@@ -1,5 +1,7 @@
 [Namespace (definición)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=297)
 
+[Namespace definido por el usuario](https://youtu.be/42TxCtBjWz8?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Namespace global](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=377)
 
 [Namespace std::](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=77)
