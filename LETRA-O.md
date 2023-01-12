@@ -42,6 +42,8 @@
 
 [Operadores(prioridad)](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=46)
 
+[Operadores AND y OR combinados(problema de prioridades)](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=353)
+
 [Operadores Aritméticos](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Operadores Aritméticos Binarios](https://youtu.be/qLIjeJgRr4M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=85)
