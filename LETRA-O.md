@@ -8,8 +8,6 @@
 
 [Operador AND](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=337)
 
-
-
 [Operador de asignación](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=92)
 
 [Operador de extracción](https://youtu.be/tSCiLWYM37A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=403)
@@ -33,8 +31,6 @@
 [Operador Not(problemas con su alta prioridad)](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=169)
 
 [Operador Or)](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=258)
-
-https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=258
 
 [Operadores](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=62)
 
