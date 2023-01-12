@@ -41,3 +41,6 @@
 [Dividir programas C++ en múltiples archivos](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [¿Dónde se encuentra el archivo <iostream> en proyecto VS?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=69)
+
+[Duración estática](https://youtu.be/0qBr33L4Hf4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=126)
+
