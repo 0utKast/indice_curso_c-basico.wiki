@@ -14,7 +14,7 @@
 
 [Variables Constantes(inicialización)](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
 
-[Variables (Ocultación o sombreado de) Constantes](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+[Variables (Ocultación o sombreado de)](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables Constantes(inicialización)](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=67)
 
