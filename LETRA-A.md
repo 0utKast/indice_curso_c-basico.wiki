@@ -10,6 +10,8 @@
 
 [Analizar linea a linea programa "Hola Mundo"](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=532)
 
+[Anidamiento de bloques](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=66)
+
 [Añadir archivos ya existentes a proyectos en Visual Studio](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=83)
 
 [Añadir nuevos archivos a proyecto en Visual Studio](https://youtu.be/gkImqVoXoQ4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=48)
