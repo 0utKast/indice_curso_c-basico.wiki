@@ -24,6 +24,8 @@
 
 [Estados de las variables en C++](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=95)
 
+[Estática (Duración)](https://youtu.be/0qBr33L4Hf4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=126)
+
 [Evaluación de expresiones (proceso)](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=396)
 
 [Evaluar expresiones](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=348)
