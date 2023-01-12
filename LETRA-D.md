@@ -4,6 +4,8 @@
 
 [Declaraciones (sintaxis)](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=396)
 
+[Declaraciones compuestas](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Define (directiva #define)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
 [Define (uso #Define para Compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
