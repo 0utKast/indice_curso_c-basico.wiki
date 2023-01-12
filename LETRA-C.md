@@ -32,7 +32,9 @@
 
 [Colisión de nombres (supuestos en los que se producen)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=135)
 
-[Columna guía en Visual Studio](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=353)
+[Columna guía en Visual Studio](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=493)
+
+[Combinación AND y OR(problema de prioridades)](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=353)
 
 [Comandos](https://youtu.be/QudXjdcwwx4?t=143)
 
