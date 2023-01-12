@@ -106,6 +106,8 @@
 
 [Conversión de tipos con truncamiento (pérdida de datos)](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=138)
 
+[Cortocircuito (Con AND y OR)](https://youtu.be/OeC8zYvo0Do?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=420)
+
 [CPP](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
 [CPP Moderno](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
