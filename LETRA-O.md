@@ -1,5 +1,7 @@
 [Objetos](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=183)
 
+[Ocultación o sombreado de Variables](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [ODR (Regla de una única definición)](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=118)
 
 [ODR. Ejemplo práctico ruptura regla definición única](https://youtu.be/Li63-q-B3IM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=76)
