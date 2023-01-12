@@ -22,6 +22,8 @@
 
 [Variables Constantes en tiempo de ejecución](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=181)
 
+[Variables Globales](https://youtu.be/0qBr33L4Hf4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables locales (alcances)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
