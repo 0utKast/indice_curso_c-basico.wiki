@@ -72,6 +72,8 @@
 
 [Compilar y ejecutar código en Visual Studio](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=715)
 
+[Comportamiento bloques animados](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=26)
+
 [Comportamientos indefinidos](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=420)
 
 [Condicional if](https://youtu.be/L5QoM9WGQCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=72)
