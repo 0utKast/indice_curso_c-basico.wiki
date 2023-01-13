@@ -14,13 +14,13 @@
 
 [Bloques(anidamiento)](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=66)
 
+[Bloques anidados (Comportamiento)](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=26)
+
 [Boole George](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=9)
 
 [boolalpha](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=234)
 
 [Boolean o Booleanos (valores)](https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
-
-https://youtu.be/-REFi2Y7_38?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ
 
 [Bytes ](https://youtu.be/QudXjdcwwx4?t=115)
 
