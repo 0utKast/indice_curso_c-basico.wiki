@@ -10,4 +10,6 @@
 
 [Librerías heredadas de C (¿Cuál es su sintaxis en C++ moderno?](https://youtu.be/AgKw28DfKPM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=654)
 
+[Linkage (Vinculación)](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=71)
+
 [Literales](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=19)
