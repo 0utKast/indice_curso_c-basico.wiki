@@ -58,5 +58,7 @@
 
 [void (usos desaconsejados)](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=68)
 
+[Vinculación (Linkage)](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=71)
+
 
 
