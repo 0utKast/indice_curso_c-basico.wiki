@@ -36,6 +36,8 @@
 
 [Asociatividad de Operadores](https://youtu.be/VsufKlwJSPA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=150)
 
+[Atributos identificadores de Variables](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Autoformateo de Codigo en Visual Studio](https://youtu.be/4zbdOyIynAM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=405)
 
 
