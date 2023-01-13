@@ -12,6 +12,8 @@
 
 [Linkage (Vinculación)](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=71)
 
+[Linkage interno](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=187)
+
 [Linkage (Tipos de)](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=111)
 
 [Literales](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=19)
