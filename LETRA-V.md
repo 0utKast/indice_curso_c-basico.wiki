@@ -26,6 +26,8 @@
 
 [Variables Constantes en tiempo de ejecución](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=181)
 
+[Variables Externas](https://youtu.be/1MdBMR6-xiY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=177)
+
 [Variables Globales](https://youtu.be/0qBr33L4Hf4?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables Globales const y constexpr, vinculación interna](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=257)
