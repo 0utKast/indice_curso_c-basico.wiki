@@ -8,7 +8,9 @@
 
 [Define (directiva #define)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
 
-[Define (uso #Define para Compilación condicional)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
+[Define (uso #Define para Compilación condicional)](https://youtu.be/1MdBMR6-xiY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=228)
+
+[Definición anticipada de una variable](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
 [Definición de alcance](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=380)
 
