@@ -60,6 +60,8 @@
 
 [Funciones (Valores de retorno. Ejemplo practico)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
 
+[Funciones (Vinculación externa. Ejemplo practico)](https://youtu.be/1MdBMR6-xiY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=44)
+
 [Funciones manipulador](https://youtu.be/SLI9pJnC7zg?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=299)
 
 
