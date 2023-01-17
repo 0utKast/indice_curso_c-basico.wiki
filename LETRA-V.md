@@ -38,6 +38,8 @@
 
 [Variables Globales constantes(Desventajas)](https://youtu.be/tVvPQPd-_kY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=361)
 
+[Variables inline](https://youtu.be/tVvPQPd-_kY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=861)
+
 [Variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables locales (alcances)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
