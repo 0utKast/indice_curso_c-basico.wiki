@@ -22,6 +22,8 @@
 
 [Sombreado, ocultación de Variables](https://youtu.be/cvunTai01sQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Static (significados de)](https://youtu.be/qsS-ucjvcSo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=1)
+
 [Static(Variables globales no-const vinulación interna)](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=187)
 
 [static_cast. Conversión de tipos explícita](https://youtu.be/YhDvtXON7Qc?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=242)
