@@ -12,6 +12,8 @@
 
 [Definición anticipada de una variable](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
+[Definición canónica](https://youtu.be/tVvPQPd-_kY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=891)
+
 [Definición de alcance](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=380)
 
 [Definición de Namespace](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=297)
