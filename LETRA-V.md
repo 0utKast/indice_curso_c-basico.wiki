@@ -52,6 +52,8 @@
 
 [Variables locales (vida util en tiempo de ejecucion)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=91)
 
+[Variables locales estáticas](https://youtu.be/qsS-ucjvcSo?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=53)
+
 [Variables no inicializadas (problemas)](https://youtu.be/MEN4w86t388?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=213)
 
 [Variables y memoria RAM](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
