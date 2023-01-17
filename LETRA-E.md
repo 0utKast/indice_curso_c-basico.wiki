@@ -41,3 +41,7 @@
 [Expresiones declarativas](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=396)
 
 [Extern (Palabra clave)](https://youtu.be/1MdBMR6-xiY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=178)
+
+[Extern con variables globales const)](hhttps://youtu.be/tVvPQPd-_kY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=492)
+
+
