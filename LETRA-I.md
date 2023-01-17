@@ -46,6 +46,8 @@
 
 [Inicializar variables en C++ (modos básicos)](https://youtu.be/L7mbqLFSRkk?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=215)
 
+[Inline (variables)](https://youtu.be/tVvPQPd-_kY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=861)
+
 [Instanciar Variables](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=339)
 
 [Int, integer, integral. Diferencias](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=345)
