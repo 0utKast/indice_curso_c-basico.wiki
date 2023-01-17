@@ -34,6 +34,8 @@
 
 [Variables Globales const y constexpr, vinculación interna](https://youtu.be/qh4SlWT9DYE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=257)
 
+[Variables Globales constantes](https://youtu.be/tVvPQPd-_kY?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=199)
+
 [Variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
 [Variables locales (alcances)](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
