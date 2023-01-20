@@ -15,3 +15,7 @@
 [Return (declaracion)](https://youtu.be/S3XtdJITqVs?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=206)
 
 [Ritchie, Dennis](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=20)
+
+[Ruta de ejecución de un programa](https://youtu.be/TH_bJTaZX0M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
+
