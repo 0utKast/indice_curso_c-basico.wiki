@@ -62,5 +62,7 @@
 
 [Programador ](https://youtu.be/QudXjdcwwx4?t=19)
 
+[Programas en línea recta ](https://youtu.be/TH_bJTaZX0M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=39)
+
 [Prototipo de definición anticipada de funcion](https://youtu.be/jd7VN7oQjUQ?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=258)
 
