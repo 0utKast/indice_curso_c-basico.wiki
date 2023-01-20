@@ -1,8 +1,8 @@
 [Adquirir datos (modos)](https://youtu.be/G0EykqjGX-Y?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=65)
 
-[Alcance](https://youtu.be/E1j_KDSUf6U?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=24)
-
 [Alcance (definición)](https://youtu.be/XJieV9sHqCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=380)
+
+[Alcance, duración y vinculación](https://youtu.be/E1j_KDSUf6U?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=24)
 
 [Alcance es una propiedad en tiempo de compilacion](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=199)
 
