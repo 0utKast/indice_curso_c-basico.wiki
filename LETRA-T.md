@@ -1,6 +1,8 @@
 
 [Tabla de Alcance, duración y vinculación](https://youtu.be/E1j_KDSUf6U?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=338)
 
+[Tabla declaraciones anticipadas](https://youtu.be/E1j_KDSUf6U?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=342)
+
 [Tabla de Operadores C++](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=110)
 
 [Tamaño de un objeto ¿Cuál es?](https://youtu.be/noeOuJxnl7A?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=113)
