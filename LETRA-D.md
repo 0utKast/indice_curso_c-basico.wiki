@@ -6,6 +6,8 @@
 
 [Declaraciones compuestas](https://youtu.be/OAK4v0E9yXU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
 
+[Declaraciones condicionales)](https://youtu.be/LkhnJEa1vMM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [Declaraciones de control de flujo](https://youtu.be/TH_bJTaZX0M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=111)
 
 [Define (directiva #define)](https://youtu.be/gEWGV3H0OSU?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=144)
