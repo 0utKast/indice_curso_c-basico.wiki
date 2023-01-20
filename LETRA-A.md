@@ -6,6 +6,8 @@
 
 [Alcance es una propiedad en tiempo de compilacion](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=199)
 
+[Alcance funciones](https://youtu.be/E1j_KDSUf6U?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=262)
+
 [Alcances variables locales](https://youtu.be/h8ozBNuVHfE?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=180)
 
 [Alto nivel ](https://youtu.be/QudXjdcwwx4?t=263)
