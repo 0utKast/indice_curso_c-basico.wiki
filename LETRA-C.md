@@ -84,6 +84,8 @@
 
 [Condicional if else](https://youtu.be/L5QoM9WGQCM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=261)
 
+[Condicionales (declaraciones)](https://youtu.be/LkhnJEa1vMM?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ)
+
 [constexpr](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=283)
 
 [constexpr como constante simbólica](https://youtu.be/T4BrvIroU3M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=698)
