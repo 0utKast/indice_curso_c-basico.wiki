@@ -1,5 +1,7 @@
 [Bell Telephone Labs](https://youtu.be/SJSO5-9EaYA?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=6)
 
+[Bifurcación](https://youtu.be/TH_bJTaZX0M?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=146)
+
 [Binario](https://youtu.be/vmfG8da4Ol0?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=152)
 
 [Bit (digito binario)](https://youtu.be/7037kFBof84?list=PLEtcGQaT56cjJWLMsy-UCQ05zogAp7zbQ&t=36)
